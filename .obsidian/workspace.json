@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "03_Projects/План исследования.md",
+                "file": "03_Projects/Критерии отбора материала.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "План исследования"
+              "title": "Критерии отбора материала"
             }
           }
         ],
@@ -114,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "03_Projects/План исследования.md",
+                "file": "03_Projects/Критерии отбора материала.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "03_Projects/План исследования.md",
+                "file": "03_Projects/Критерии отбора материала.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "03_Projects/План исследования.md",
+                "file": "03_Projects/Критерии отбора материала.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -205,8 +205,10 @@
   },
   "active": "a3be9e904a9185ed",
   "lastOpenFiles": [
-    "04_Drafts/Без названия.md",
     "03_Projects/План исследования.md",
+    "03_Projects/Критерии отбора материала.md",
+    "04_Drafts/Без названия.md",
+    "04_Drafts/Без названия 1.md",
     "02_Notes/Стилистические особенности фразеологизмов.md",
     "02_Notes/Фразеологизмы в коммуникативных ситуациях.md",
     "02_Notes/Семантика фразеологизмов с компонентом друг.md",
