@@ -202,11 +202,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c3ccb55ac55787c1",
+  "active": "34bda53fb79ed76a",
   "lastOpenFiles": [
-    "_Templates/Шаблон карточки источника.md",
-    "_Templates/Шаблон коммуникативного упражнения.md",
+    "02_Notes/Тест шаблона.md",
     "_Templates/Шаблон аналитической заметки.md",
+    "_Templates/Шаблон коммуникативного упражнения.md",
+    "_Templates/Шаблон карточки источника.md",
     "README.md",
     "Без названия.base",
     "05_Output/Библиография для исследования.md",
@@ -238,7 +239,6 @@
     "00_Inbox.md",
     "Без названия 1",
     "_Templates.md",
-    "04_Drafts.md",
-    "03_Projects.md"
+    "04_Drafts.md"
   ]
 }
