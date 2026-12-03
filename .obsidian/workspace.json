@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "_Templates/Шаблон коммуникативного упражнения.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Шаблон коммуникативного упражнения"
             }
           },
           {
@@ -113,7 +113,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "_Templates/Шаблон коммуникативного упражнения.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -132,7 +132,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "_Templates/Шаблон коммуникативного упражнения.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -175,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "_Templates/Шаблон коммуникативного упражнения.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,6 +204,10 @@
   },
   "active": "c3ccb55ac55787c1",
   "lastOpenFiles": [
+    "_Templates/Шаблон карточки источника.md",
+    "_Templates/Шаблон коммуникативного упражнения.md",
+    "_Templates/Шаблон аналитической заметки.md",
+    "README.md",
     "Без названия.base",
     "05_Output/Библиография для исследования.md",
     "05_Output/Аннотация исследования.md",
@@ -221,7 +225,6 @@
     "Без названия.md",
     "01_Literature/Полонникова - Обучение фразеологии -2020.md",
     "00_Inbox/Первичная выписка - фразеологизмы с компонентом друг.md",
-    "README.md",
     "_Attachments",
     "_Templates",
     "05_Output",
@@ -236,9 +239,6 @@
     "Без названия 1",
     "_Templates.md",
     "04_Drafts.md",
-    "03_Projects.md",
-    "02_Notes.md",
-    "01_Literature.md",
-    "obsidian-nir-berzekova"
+    "03_Projects.md"
   ]
 }
