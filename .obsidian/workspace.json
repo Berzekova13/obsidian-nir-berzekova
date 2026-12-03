@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Inbox/Первичная выписка - фразеологизмы с компонентом друг.md",
+                "file": "01_Literature/Полонникова - Обучение фразеологии -2020.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Первичная выписка - фразеологизмы с компонентом друг"
+              "title": "Полонникова - Обучение фразеологии -2020"
             }
           }
         ],
@@ -114,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00_Inbox/Первичная выписка - фразеологизмы с компонентом друг.md",
+                "file": "01_Literature/Полонникова - Обучение фразеологии -2020.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -133,7 +133,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00_Inbox/Первичная выписка - фразеологизмы с компонентом друг.md",
+                "file": "01_Literature/Полонникова - Обучение фразеологии -2020.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Inbox/Первичная выписка - фразеологизмы с компонентом друг.md",
+                "file": "01_Literature/Полонникова - Обучение фразеологии -2020.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -206,8 +206,9 @@
   },
   "active": "a3be9e904a9185ed",
   "lastOpenFiles": [
-    "README.md",
     "00_Inbox/Первичная выписка - фразеологизмы с компонентом друг.md",
+    "01_Literature/Полонникова - Обучение фразеологии -2020.md",
+    "README.md",
     "_Attachments",
     "_Templates",
     "05_Output",
